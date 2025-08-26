@@ -1,0 +1,13 @@
+.
+├── app/
+│   ├── __init__.py        (create empty file)
+│   ├── main.py
+│   ├── scoring.py
+│   ├── utils.py
+│   └── learning.py
+├── manatal_client.py
+├── tests/
+│   ├── test_scoring.py
+│   └── test_learning.py
+├── requirements.txt
+└── Dockerfile
